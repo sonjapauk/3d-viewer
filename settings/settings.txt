@@ -1,0 +1,8 @@
+color_lines 1 0 0
+color_background 0.1 0.1 0.1
+color_point 1 0.1 0.1
+projection_type orthographic
+point_type none
+line_type casual
+line_width 1
+point_size 5
